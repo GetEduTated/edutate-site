@@ -1,0 +1,249 @@
+/* ===================================================================
+   Colors — true sRGB values from the EduTatePD_june14 pitch deck.
+   Core: Ink Navy, Coral Orange, Sky Teal, Cream.
+   Buttons use NAVY text on coral/teal fills (white-on-coral fails WCAG).
+   =================================================================== */
+:root {
+  /* ---- Core brand (shorthand aliases of the scale defaults) ---- */
+  --color-navy: #001524;   /* Ink Navy   — primary background & dark surfaces */
+  --color-coral: #ff7843;  /* Coral      — primary accent, CTAs, the "Tate" mark */
+  --color-teal: #63c2d5;   /* Sky Teal   — secondary accent, links, tags */
+  --color-cream: #fff4e5;  /* Cream      — light text on navy & light surfaces */
+
+  /* ---- Ink Navy scale (primary background & dark surfaces) ---- */
+  --navy-50:  #f2f3f4;
+  --navy-100: #dadddf;
+  --navy-200: #c2c7ca;
+  --navy-300: #aab1b6;
+  --navy-400: #919aa1;
+  --navy-500: #79848c;
+  --navy-600: #616e77;
+  --navy-700: #495862;
+  --navy-800: #30414e;
+  --navy-900: #182b39;
+  --navy-950: #001524;   /* brand default */
+
+  /* ---- Coral Orange scale (primary accent) ---- */
+  --coral-50:  #fff8f6;
+  --coral-100: #ffdfd2;
+  --coral-200: #ffc5ae;
+  --coral-300: #ffab8a;
+  --coral-400: #ff9267;
+  --coral-500: #ff7843;  /* brand default */
+  --coral-600: #d86537;
+  --coral-700: #b2512b;
+  --coral-800: #8b3e1f;
+  --coral-900: #642a13;
+  --coral-950: #3e1707;
+
+  /* ---- Sky Teal scale (secondary accent) ---- */
+  --teal-50:  #f7fcfd;
+  --teal-100: #daf0f5;
+  --teal-200: #bce5ed;
+  --teal-300: #9ed9e5;
+  --teal-400: #81cedd;
+  --teal-500: #63c2d5;   /* brand default */
+  --teal-600: #53a5b6;
+  --teal-700: #428896;
+  --teal-800: #326b77;
+  --teal-900: #214d57;
+  --teal-950: #113038;
+
+  /* ---- Cream scale (warm neutral) ---- */
+  --cream-50:  #fff4e5;  /* brand default */
+  --cream-100: #ece0d0;
+  --cream-200: #d9cdbc;
+  --cream-300: #c7b9a7;
+  --cream-400: #b4a693;
+  --cream-500: #a1927e;
+  --cream-600: #8e7e69;
+  --cream-700: #7b6b55;
+  --cream-800: #695740;
+  --cream-900: #56432c;
+  --cream-950: #433017;
+
+  /* ---- Pure values ---- */
+  --white: #ffffff;
+  --black: #000000;
+}
+
+/* ===================================================================
+   Typography — Poppins (display) + DM Sans (body).
+   A fluid type scale plus role aliases used across components & kits.
+   =================================================================== */
+:root {
+  /* ---- Families ---- */
+  --font-display: "Poppins", "Montserrat", system-ui, sans-serif;
+  --font-body: "DM Sans", "Inter", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* ---- Weights ---- */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+
+  /* ---- Type scale (px-based, rem units) ---- */
+  --text-xs:   0.75rem;   /* 12px — micro labels, legal */
+  --text-sm:   0.875rem;  /* 14px — captions, helper text */
+  --text-base: 1rem;      /* 16px — body default */
+  --text-md:   1.125rem;  /* 18px — lead body */
+  --text-lg:   1.375rem;  /* 22px — small headings */
+  --text-xl:   1.75rem;   /* 28px — card titles */
+  --text-2xl:  2.25rem;   /* 36px — section headings */
+  --text-3xl:  3rem;      /* 48px — page headings */
+  --text-4xl:  4rem;      /* 64px — hero */
+  --text-5xl:  5.25rem;   /* 84px — display / big numbers */
+
+  /* ---- Line heights ---- */
+  --leading-tight: 1.05;   /* display headlines */
+  --leading-snug: 1.2;     /* headings */
+  --leading-normal: 1.5;   /* body */
+  --leading-relaxed: 1.65; /* long-form prose */
+
+  /* ---- Letter spacing ---- */
+  --tracking-tighter: -0.03em; /* big display, the wordmark */
+  --tracking-tight: -0.01em;   /* headings */
+  --tracking-normal: 0;
+  --tracking-wide: 0.02em;
+  --tracking-kicker: 0.16em;   /* uppercase eyebrows / kickers */
+}
+
+/* ===================================================================
+   Spacing — 4px base grid, plus layout container/radius rhythm tokens.
+   =================================================================== */
+:root {
+  /* ---- 4px spacing scale ---- */
+  --space-0: 0;
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.5rem;   /* 24px */
+  --space-6: 2rem;     /* 32px */
+  --space-7: 2.5rem;   /* 40px */
+  --space-8: 3rem;     /* 48px */
+  --space-9: 4rem;     /* 64px */
+  --space-10: 5rem;    /* 80px */
+  --space-12: 7rem;    /* 112px */
+  --space-16: 10rem;   /* 160px */
+
+  /* ---- Layout ---- */
+  --container-sm: 640px;
+  --container-md: 880px;
+  --container-lg: 1120px;
+  --container-xl: 1280px;
+  --gutter: var(--space-5);
+  --section-y: var(--space-12);  /* vertical rhythm between page sections */
+}
+
+/* ===================================================================
+   Effects — radii, borders, shadows, the coral "Tate bar" motif,
+   transitions & easing. Shadows are soft and warm-neutral; on navy,
+   elevation reads through subtle cream-tinted borders + glow.
+   =================================================================== */
+:root {
+  /* ---- Corner radii (friendly, rounded — never sharp) ---- */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;   /* default for buttons, inputs, tags */
+  --radius-lg: 16px;   /* cards */
+  --radius-xl: 24px;   /* feature panels, modals */
+  --radius-2xl: 32px;  /* hero containers */
+  --radius-pill: 999px;
+
+  /* ---- Borders ---- */
+  --border-width: 1px;
+  --border-hairline: rgba(255, 244, 229, 0.12); /* cream @ 12% — dividers on navy */
+  --border-soft: rgba(0, 21, 36, 0.10);         /* navy @ 10% — dividers on light */
+  --border-strong: rgba(0, 21, 36, 0.16);
+
+  /* ---- Shadows (light surfaces) ---- */
+  --shadow-xs: 0 1px 2px rgba(0, 21, 36, 0.06);
+  --shadow-sm: 0 2px 6px rgba(0, 21, 36, 0.08);
+  --shadow-md: 0 8px 24px rgba(0, 21, 36, 0.10);
+  --shadow-lg: 0 18px 48px rgba(0, 21, 36, 0.14);
+  /* ---- Glows (accent emphasis, focus rings) ---- */
+  --shadow-coral: 0 8px 28px rgba(255, 120, 67, 0.28);
+  --shadow-teal: 0 8px 28px rgba(99, 194, 213, 0.26);
+  --focus-ring: 0 0 0 3px rgba(99, 194, 213, 0.55);
+
+  /* ---- The "Tate bar" — the 5pt coral rule that prefixes the wordmark
+          and section headers. A signature brand element. ---- */
+  --tate-bar-width: 5px;
+  --tate-bar-color: var(--coral-500);
+  --tate-bar-radius: 2px;
+
+  /* ---- Motion — quick, confident, no bounce ---- */
+  --ease-standard: cubic-bezier(0.2, 0.6, 0.2, 1); /* @kind other */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+  --duration-fast: 120ms; /* @kind other */
+  --duration-base: 200ms; /* @kind other */
+  --duration-slow: 320ms; /* @kind other */
+  --transition-base: all var(--duration-base) var(--ease-standard);
+}
+
+/* ===================================================================
+   Semantic aliases — map raw tokens to roles. Components & kits should
+   prefer these. Two surface modes:
+     • DARK (default brand context): navy background, cream text.
+     • LIGHT: cream / white surfaces, navy text.
+   =================================================================== */
+:root {
+  /* ---- Brand accents ---- */
+  --accent: var(--coral-500);
+  --accent-hover: var(--coral-600);
+  --accent-active: var(--coral-700);
+  --accent-soft: var(--coral-100);
+  --accent-on: var(--navy-950);        /* text/icon ON a coral fill — NAVY, never white */
+
+  --accent-2: var(--teal-500);
+  --accent-2-hover: var(--teal-600);
+  --accent-2-soft: var(--teal-100);
+  --accent-2-on: var(--navy-950);      /* text ON a teal fill — navy */
+
+  /* ---- DARK surface mode (the default EduTate look) ---- */
+  --bg: var(--navy-950);               /* page background */
+  --bg-raised: #06202f;                /* raised panel on navy */
+  --surface-card: rgba(255, 244, 229, 0.04);  /* card fill on navy */
+  --surface-card-hover: rgba(255, 244, 229, 0.07);
+  --border-card: var(--border-hairline);
+  --text-primary: var(--cream-50);     /* headings & body on navy */
+  --text-secondary: var(--navy-300);   /* muted body on navy */
+  --text-tertiary: var(--navy-400);    /* captions / disabled on navy */
+  --text-link: var(--teal-500);
+  --text-accent: var(--coral-500);     /* accent numbers / emphasis on navy */
+
+  /* ---- LIGHT surface mode — set [data-theme="light"] or use the
+          alias vars below directly on a light section ---- */
+  --light-bg: var(--cream-50);
+  --light-surface-card: var(--white);
+  --light-border-card: var(--border-soft);
+  --light-text-primary: var(--navy-950);
+  --light-text-secondary: var(--navy-700);
+  --light-text-tertiary: var(--navy-500);
+  --light-text-link: var(--teal-700);   /* darker teal for AA on cream */
+  --light-text-accent: var(--coral-700);/* darker coral for AA on cream */
+
+  /* ---- State / feedback ---- */
+  --success: var(--teal-600);
+  --warning: var(--coral-400);
+  --danger: #e2552f;
+  --info: var(--teal-500);
+}
+
+/* Light theme scope — flip the surface roles in one place. */
+[data-theme="light"] {
+  --bg: var(--cream-50);
+  --bg-raised: var(--white);
+  --surface-card: var(--white);
+  --surface-card-hover: var(--cream-100);
+  --border-card: var(--border-soft);
+  --text-primary: var(--navy-950);
+  --text-secondary: var(--navy-700);
+  --text-tertiary: var(--navy-500);
+  --text-link: var(--teal-700);
+  --text-accent: var(--coral-700);
+}
+
