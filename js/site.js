@@ -5,9 +5,10 @@
 // Empty = the page offers the message form only. Set = the calendar appears beside it.
 const BOOKING_URL = "";
 
-// Where the message form posts (a form service or serverless endpoint that emails Jarrett).
+// Where the message form posts: a Google Apps Script web app in the EduTate Google account
+// ("EduTate website message form") that emails each message to Jarrett.
 // Empty = the form opens the visitor's email app with the message filled in.
-const FORM_ENDPOINT = "";
+const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbwHqjZxKPvAiEd5YtUgGgkDQXvE4xnGPMDGkDfXZRs7zQHyYTLGbqMcLMcuxTkxQimj/exec";
 
 const CONTACT_EMAIL = "jarrett@edutate.org";
 
@@ -50,7 +51,8 @@ const CONTACT_EMAIL = "jarrett@edutate.org";
     try {
       const response = await fetch(FORM_ENDPOINT, {
         method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        // Sent as plain text on purpose: Apps Script cannot answer the browser's pre-flight check for JSON.
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify({ name, email, school, message }),
       });
       if (!response.ok) throw new Error("Request failed: " + response.status);
