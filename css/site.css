@@ -64,6 +64,7 @@ a { color: var(--ink); }
 .wordmark { font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; letter-spacing: -0.03em; text-decoration: none; color: var(--ink); }
 .wordmark span { color: var(--coral); }
 .site-footer .wordmark { color: #fff; }
+.site-footer .wordmark span { color: #e8774f; }
 .site-nav { display: flex; flex-wrap: wrap; gap: 2px; }
 .site-nav a { padding: 8px 12px; font-weight: 600; font-size: 0.93rem; text-decoration: none; color: var(--muted); border-radius: 999px; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--ink); background: var(--band); }
