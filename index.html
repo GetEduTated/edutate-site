@@ -31,15 +31,34 @@
 
   <main id="main">
     <!-- ============ HERO ============ -->
-    <section class="hero hero-words" id="top">
+    <section class="hero hero-navy" id="top">
       <div class="wrap">
-        <h1 class="h1">Most edtech is built for educators. <span class="accent">Ours is built by one.</span></h1>
-        <div class="hero-foot">
-          <p class="lead">Custom tools and pragmatic consulting for schools, from someone actively living the problems they solve. Advice you can act on, and builds that are yours to keep.</p>
-          <div class="actions">
-            <a class="btn" href="#book">Tell us the problem →</a>
-            <a class="link" href="#work">See what we've built ↓</a>
-          </div>
+        <h1 class="h1" id="headline">Most edtech is built for educators. <span class="accent">Ours is built by one.</span></h1>
+        <!-- Rotating headline: each visit shows the next one. To add or edit headlines, change this list.
+             The first entry should match the text in the h1 above, which is what search engines read. -->
+        <script>
+        {
+          const headlines = [
+            ["Most edtech is built for educators.", "Ours is built by one."],
+            ["Stop working around your software.", "We build what\u2019s missing."],
+            ["\u201cThere\u2019s no good software for this.\u201d", "We treat that as a to-do list."],
+          ];
+          let n;
+          try {
+            n = (Number(localStorage.getItem("edutate-headline")) || 0) % headlines.length;
+            localStorage.setItem("edutate-headline", String(n + 1));
+          } catch (error) {
+            n = Math.floor(Math.random() * headlines.length);
+          }
+          const h1 = document.getElementById("headline");
+          h1.firstChild.textContent = headlines[n][0] + " ";
+          h1.querySelector("span").textContent = headlines[n][1];
+        }
+        </script>
+        <p class="lead">Custom tools and pragmatic consulting for schools, from someone actively living the problems they solve. Advice you can act on, and builds that are yours to keep.</p>
+        <div class="actions">
+          <a class="btn" href="#book">Tell us the problem →</a>
+          <a class="link" href="#work">See what we've built ↓</a>
         </div>
       </div>
     </section>
