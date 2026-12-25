@@ -148,13 +148,16 @@ a { color: var(--ink); }
 #problems .h2 { text-align: center; max-width: 17em; margin: 0 auto; }
 #work .h2, #services .h2 { max-width: 22ch; }
 .problems { margin: 48px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-.problems > div { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
-.problems > div::before { content: ""; display: block; width: 36px; height: 36px; margin-bottom: 18px; border-radius: 10px; background: radial-gradient(circle, var(--coral) 0 7px, var(--coral-soft) 7.5px); }
+.problems > div { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--ink); border-radius: 4px 4px 12px 12px; padding: 24px; }
 .problems dt { font-family: var(--font-display); font-weight: 700; font-size: 1.06rem; line-height: 1.35; letter-spacing: -0.01em; }
 .problems dd { margin: 10px 0 0; font-size: 0.95rem; line-height: 1.55; color: var(--muted); }
-.work-words article { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 56px; padding: 32px 0; border-top: 1px solid var(--border-strong); }
-.work-words { margin-top: 56px; }
-.work-words .work-title { line-height: 1.15; }
+.work-rows { margin-top: 56px; display: flex; flex-direction: column; gap: 72px; }
+.work-rows article { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+.work-rows article:nth-child(even) .window { order: 2; }
+.work-rows .window { width: 100%; }
+.work-rows .window-body { min-height: 270px; }
+.work-rows .work-title { line-height: 1.15; }
+.work-rows .lead { color: var(--muted); font-size: 1.05rem; }
 .built { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; }
 .services { margin-top: 48px; gap: 40px; }
 .services .body { margin-top: 12px; font-size: 1.05rem; }
@@ -171,7 +174,11 @@ a { color: var(--ink); }
   .hero-shot { margin-top: 44px; }
   .window-body { min-height: 220px; }
   .problems { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .work-words article, .founder-words { grid-template-columns: minmax(0, 1fr); }
+  .founder-words { grid-template-columns: minmax(0, 1fr); }
+  .work-rows { gap: 56px; }
+  .work-rows article { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .work-rows article:nth-child(even) .window { order: 0; }
+  .work-rows .window-body { min-height: 200px; }
   .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .work-list { gap: 56px; }
   .work-row .shot, .work-row .shot-pending { order: 2; }
