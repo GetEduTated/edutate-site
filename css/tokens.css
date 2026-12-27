@@ -1,14 +1,15 @@
 /* ===================================================================
-   Colors — true sRGB values from the EduTatePD_june14 pitch deck.
-   Core: Ink Navy, Coral Orange, Sky Teal, Cream.
-   Buttons use NAVY text on coral/teal fills (white-on-coral fails WCAG).
+   Colors — the refined site palette chosen December 2026: navy with a touch
+   of coral on a white page with a warm off-white band. Softer than the pitch
+   deck values. Coral is an accent only (logo, headline emphasis, small marks),
+   never a button fill. Buttons are navy with white text.
    =================================================================== */
 :root {
   /* ---- Core brand (shorthand aliases of the scale defaults) ---- */
-  --color-navy: #001524;   /* Ink Navy   — primary background & dark surfaces */
-  --color-coral: #ff7843;  /* Coral      — primary accent, CTAs, the "Tate" mark */
+  --color-navy: #182b40;   /* Ink Navy   — primary background & dark surfaces */
+  --color-coral: #d25f3c;  /* Coral      — primary accent, CTAs, the "Tate" mark */
   --color-teal: #63c2d5;   /* Sky Teal   — secondary accent, links, tags */
-  --color-cream: #fff4e5;  /* Cream      — light text on navy & light surfaces */
+  --color-cream: #f7f4ef;  /* Cream      — light text on navy & light surfaces */
 
   /* ---- Ink Navy scale (primary background & dark surfaces) ---- */
   --navy-50:  #f2f3f4;
@@ -20,8 +21,8 @@
   --navy-600: #616e77;
   --navy-700: #495862;
   --navy-800: #30414e;
-  --navy-900: #182b39;
-  --navy-950: #001524;   /* brand default */
+  --navy-900: #3e4c5d;
+  --navy-950: #182b40;   /* brand default */
 
   /* ---- Coral Orange scale (primary accent) ---- */
   --coral-50:  #fff8f6;
@@ -29,9 +30,9 @@
   --coral-200: #ffc5ae;
   --coral-300: #ffab8a;
   --coral-400: #ff9267;
-  --coral-500: #ff7843;  /* brand default */
-  --coral-600: #d86537;
-  --coral-700: #b2512b;
+  --coral-500: #d25f3c;  /* brand default */
+  --coral-600: #bd5433;
+  --coral-700: #a5482b;
   --coral-800: #8b3e1f;
   --coral-900: #642a13;
   --coral-950: #3e1707;
@@ -50,7 +51,7 @@
   --teal-950: #113038;
 
   /* ---- Cream scale (warm neutral) ---- */
-  --cream-50:  #fff4e5;  /* brand default */
+  --cream-50:  #f7f4ef;  /* brand default */
   --cream-100: #ece0d0;
   --cream-200: #d9cdbc;
   --cream-300: #c7b9a7;
@@ -68,13 +69,13 @@
 }
 
 /* ===================================================================
-   Typography — Poppins (display) + DM Sans (body).
+   Typography — Manrope (display) + Inter (body).
    A fluid type scale plus role aliases used across components & kits.
    =================================================================== */
 :root {
   /* ---- Families ---- */
-  --font-display: "Poppins", "Montserrat", system-ui, sans-serif;
-  --font-body: "DM Sans", "Inter", system-ui, sans-serif;
+  --font-display: "Manrope", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
   /* ---- Weights ---- */
@@ -156,16 +157,16 @@
   /* ---- Borders ---- */
   --border-width: 1px;
   --border-hairline: rgba(255, 244, 229, 0.12); /* cream @ 12% — dividers on navy */
-  --border-soft: rgba(0, 21, 36, 0.10);         /* navy @ 10% — dividers on light */
-  --border-strong: rgba(0, 21, 36, 0.16);
+  --border-soft: rgba(24, 43, 64, 0.10);         /* navy @ 10% — dividers on light */
+  --border-strong: rgba(24, 43, 64, 0.16);
 
   /* ---- Shadows (light surfaces) ---- */
-  --shadow-xs: 0 1px 2px rgba(0, 21, 36, 0.06);
-  --shadow-sm: 0 2px 6px rgba(0, 21, 36, 0.08);
-  --shadow-md: 0 8px 24px rgba(0, 21, 36, 0.10);
-  --shadow-lg: 0 18px 48px rgba(0, 21, 36, 0.14);
+  --shadow-xs: 0 1px 2px rgba(24, 43, 64, 0.06);
+  --shadow-sm: 0 2px 6px rgba(24, 43, 64, 0.08);
+  --shadow-md: 0 8px 24px rgba(24, 43, 64, 0.10);
+  --shadow-lg: 0 18px 48px rgba(24, 43, 64, 0.14);
   /* ---- Glows (accent emphasis, focus rings) ---- */
-  --shadow-coral: 0 8px 28px rgba(255, 120, 67, 0.28);
+  --shadow-coral: 0 8px 28px rgba(210, 95, 60, 0.28);
   --shadow-teal: 0 8px 28px rgba(99, 194, 213, 0.26);
   --focus-ring: 0 0 0 3px rgba(99, 194, 213, 0.55);
 
@@ -247,3 +248,17 @@
   --text-accent: var(--coral-700);
 }
 
+
+/* ===================================================================
+   Site roles — the handful of values the site's own stylesheet uses.
+   =================================================================== */
+:root {
+  --ink: var(--navy-950);       /* headings, buttons, dark sections */
+  --text: var(--navy-900);      /* body copy */
+  --muted: #4f5d6e;             /* secondary copy */
+  --coral: var(--coral-500);
+  --coral-soft: #f6ddd1;
+  --band: var(--cream-50);      /* warm off-white section background */
+  --line: #e9e4dc;
+  --line-strong: #cec7bc;
+}
