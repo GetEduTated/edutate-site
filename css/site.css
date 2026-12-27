@@ -162,7 +162,11 @@ a { color: var(--ink); }
 .services { margin-top: 48px; gap: 48px; }
 .services > div { border-top: 2px solid var(--coral); padding-top: 24px; }
 .services .body { margin-top: 12px; font-size: 1.02rem; color: rgba(255, 255, 255, 0.84); }
-.founder-words { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 56px; }
+.founder-note { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 64px; align-items: center; }
+.founder-photo { width: 300px; height: 340px; object-fit: cover; object-position: 50% 20%; border-radius: 12px; }
+.founder-note .h2 { margin-bottom: 20px; }
+.founder-note .lead { margin-bottom: 14px; max-width: 36em; }
+.founder-name { font-weight: 600; color: var(--ink); margin: 20px 0 16px; }
 #book .book-intro { margin-bottom: 0; }
 .book-intro .book-col { margin-top: 36px; }
 
@@ -175,7 +179,8 @@ a { color: var(--ink); }
   .hero-shot { margin-top: 44px; }
   .window-body { min-height: 220px; }
   .problems { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .founder-words { grid-template-columns: minmax(0, 1fr); }
+  .founder-note { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .founder-photo { width: 200px; height: 230px; }
   .work-rows { gap: 56px; }
   .work-rows article { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .work-rows article:nth-child(even) .window { order: 0; }
