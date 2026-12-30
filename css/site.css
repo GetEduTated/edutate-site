@@ -135,7 +135,8 @@ a { color: var(--ink); }
 /* ---- Home ---- */
 .hero-clean { padding: 80px 0 0; text-align: center; }
 .hero-clean .h1 { max-width: 15.5em; margin: 0 auto; }
-.hero-clean .lead { margin: 24px auto 0; max-width: 40em; color: var(--muted); }
+.hero-clean .lead { margin: 24px auto 0; max-width: 800px; font-size: clamp(1.25rem, 1.9vw, 1.6rem); font-weight: 500; line-height: 1.5; color: var(--ink); }
+.hero-clean .lead mark { background: linear-gradient(transparent 58%, var(--coral-soft) 58%); color: inherit; font-weight: 700; padding: 0 2px; }
 .hero-clean .actions { justify-content: center; }
 .hero-shot { margin-top: 64px; padding-bottom: 8px; background: linear-gradient(to bottom, #fff 0, #fff 48px, var(--band) 48px); }
 /* Stand-in for a product screenshot: an <img> with class "window" takes its place. */
