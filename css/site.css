@@ -146,7 +146,9 @@ a { color: var(--ink); }
 .window-bar span { margin-left: 10px; }
 .window-body { min-height: 380px; display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; color: var(--muted); font-weight: 600; font-size: 0.95rem; background: repeating-linear-gradient(135deg, #fff 0 14px, var(--band) 14px 15px); }
 #problems { padding-top: 72px; }
-#problems .h2 { text-align: center; max-width: 17em; margin: 0 auto; }
+#problems .h2 { text-align: center; max-width: 24em; margin: 0 auto; }
+#problems .h2 > span:first-child { display: block; }
+#problems .h2 .accent { color: var(--coral); }
 #work .h2, #services .h2 { max-width: 22ch; }
 .problems { margin: 48px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .problems > div { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--ink); border-radius: 4px 4px 12px 12px; padding: 24px; }
